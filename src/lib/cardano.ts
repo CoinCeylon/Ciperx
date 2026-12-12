@@ -15,7 +15,12 @@ export async function anchorAudit(
   // Testnet network-id alone cannot distinguish Preview from Preprod.
   // Verify that this wallet actually has usable UTxOs on Preprod.
   const walletUtxos = await wallet.getUtxos();
-  const networkUtxos = await provider.fetchAddressUTxOs(address);
+  // A wallet may return an unused change address. Probe an actual wallet
+  // input instead, so funded HD wallets are not incorrectly rejected.
+  const probe = walletUtxos[0];
+  const networkUtxos = probe
+    ? await provider.fetchUTxOs(probe.input.txHash, probe.input.outputIndex)
+    : [];
   if (
     !walletUtxos.some((w) =>
       networkUtxos.some(
