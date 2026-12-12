@@ -1,0 +1,24 @@
+CiperX AidPass
+Copyright 2026 AidPass contributors
+Licensed under the Apache License, Version 2.0.
+
+Original application, Compact contract, user interface, tests, and adoption design
+were created for the Ciperx UniHack 2026 submission with AI-assisted implementation.
+
+Midnight's official documentation and example-hello-world (Midnight Foundation,
+Apache-2.0) informed the SDK setup, local wallet configuration and compose.yml.
+The local container configuration is adapted from that example and retains its
+upstream image versions/digests. Sources:
+https://github.com/midnightntwrk/example-hello-world
+https://docs.midnight.network/
+
+Mesh SDK supplies the Cardano transaction and CIP-30 wallet implementation.
+https://github.com/MeshJS/mesh
+
+React, Vite, TypeScript, Lucide icons, and other dependencies retain their
+respective licences. DM Sans and Manrope are used under the SIL Open Font License
+through Google Fonts; the application includes system-font fallbacks.
+
+Workshop presentation decks belong to their respective authors and are not
+redistributed with this repository. No affiliation, sponsor commitment, verified
+pilot, or institutional endorsement is claimed.

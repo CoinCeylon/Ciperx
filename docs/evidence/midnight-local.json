@@ -1,0 +1,102 @@
+{
+  "recordedAt": "2026-12-12T13:28:08.626Z",
+  "network": "Midnight local devnet (undeployed)",
+  "compiler": "0.37.0",
+  "runtime": "0.22.0",
+  "midnightJs": "6.0.0",
+  "proofServer": "9.0.2",
+  "deployTxId": "00956efb13b5809fe0e7d32a0d243c201d4b428adec3e3a7a9150eada8a48cab24",
+  "checks": [
+    {
+      "check": "Deploy, register three credentials, and open round",
+      "passed": true
+    },
+    {
+      "check": "Generate ZK membership proof and confirm claim on chain",
+      "passed": true
+    },
+    {
+      "check": "Reject duplicate claim",
+      "passed": true
+    },
+    {
+      "check": "Reject unapproved credential",
+      "passed": true
+    },
+    {
+      "check": "Generate redemption proof and confirm merchant redemption",
+      "passed": true
+    },
+    {
+      "check": "Reject repeat redemption",
+      "passed": true
+    }
+  ],
+  "snapshot": {
+    "campaign": "2f1afea1528f78908c86fe6a4adffd4b58a594613f9e43b0c16f23c3f4f25b7c",
+    "phase": "Open",
+    "capacity": 30,
+    "issued": 3,
+    "claimed": 1,
+    "redeemed": 1,
+    "root": "6ad63c1a330d06ef96e79bd262618ba433667d8873d91d91c62db8ed38b7f3b2",
+    "vouchers": [
+      {
+        "nullifier": "18d6d019c0ea6fdddc443127c9be706438f09a03984a8771c523210dbcf09b46",
+        "commitment": "4de266ebd0e7d68efb8d4737bb69dfe9f2c9fe138dbb6a02178a2d464f742b8a",
+        "spent": true
+      }
+    ],
+    "events": [
+      {
+        "sequence": 1,
+        "action": "registerCredential",
+        "at": "2026-12-12T13:26:27.053Z",
+        "credential": "32d7e00a1baf96368a58fb6b649cfecbaadd8b14e77c3e9fd09773fa5b491fb2",
+        "digest": "c006169571c2562b1fc86377f0f1f9273e3e198937ab18e8dcd678e4b22abf38",
+        "txHash": "0081df02087c4fd263bf7d9b7cdb45a4479de841401e7a17acec50d86323839912"
+      },
+      {
+        "sequence": 2,
+        "action": "registerCredential",
+        "at": "2026-12-12T13:26:49.747Z",
+        "credential": "6d041a9c68063f0938ba634686fcb0867548a165c53132df39710597b58f7edb",
+        "digest": "3dac60ce7ec8e5b73fb3b2e7bc5158fd0e2f7e44e2bfefe0de9084a391a83133",
+        "txHash": "00bfbc99d0f9ced62fabbdd5854febe01a0af1612c392258381773cb8e569ca10a"
+      },
+      {
+        "sequence": 3,
+        "action": "registerCredential",
+        "at": "2026-12-12T13:27:08.437Z",
+        "credential": "895a25a91741cb2f83967f9fb3f232fed7ad2c980a5420cd687618ad34b0188b",
+        "digest": "55c47e97187b5cd7a86b93c942b292776f1b164af42e6733b421f3219c690b4d",
+        "txHash": "00f6662e50b5a9d1cbf90b7bff72b03010d2e34375428ae2ef571310e2d617fe3e"
+      },
+      {
+        "sequence": 4,
+        "action": "openCampaign",
+        "at": "2026-12-12T13:27:25.777Z",
+        "digest": "fa8758d33c9772246f82ff44902a042eaab50759779d93795ca4737a162687e6",
+        "txHash": "00fc27749e6388361414b3ea1af112d55f096b3d7e48ef713e5f0f1a6fdbf32265"
+      },
+      {
+        "sequence": 5,
+        "action": "claim",
+        "at": "2026-12-12T13:27:49.795Z",
+        "nullifier": "18d6d019c0ea6fdddc443127c9be706438f09a03984a8771c523210dbcf09b46",
+        "digest": "73ab3f7a7bb06e3b223b0b6de53a80521e05fdb664505187a0c5e75ee2864b7c",
+        "txHash": "00c207229c1b3ea15040bb3ba0104e23bc63f51db915b4eab761f9d2127e1984ee"
+      },
+      {
+        "sequence": 6,
+        "action": "redeem",
+        "at": "2026-12-12T13:28:08.498Z",
+        "nullifier": "18d6d019c0ea6fdddc443127c9be706438f09a03984a8771c523210dbcf09b46",
+        "digest": "37cc459e08cc59f6837786b6ece56275759cd6cd2769234a36492b4f28260cb9",
+        "txHash": "002253f946a7705b3ad5bd10373164bc04b068d83fdf4d776b9dd7681ae61da11c"
+      }
+    ],
+    "mode": "midnight-local",
+    "contractAddress": "cb94b85ec28250c28b1ea3135f72d6c689f23a734c411ee24f095bd3fcb3eec2"
+  }
+}

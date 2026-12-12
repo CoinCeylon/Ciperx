@@ -1,0 +1,9 @@
+node_modules
+dist
+.tools
+.private
+.reference
+contracts/managed
+package-lock.json
+docs/evidence
+test-results

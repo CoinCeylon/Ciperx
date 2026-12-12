@@ -1,0 +1,179 @@
+{
+  "manifest-version": "1",
+  "compiler-version": "0.37.0",
+  "compiler-commit": "60d8bf03033698ffcad47d905f861fcfae639859",
+  "language-version": "0.29.0",
+  "runtime-version": "0.22.0",
+  "compiler": {
+    "type": "directory",
+    "contract-info.json": {
+      "type": "file",
+      "size": 7036,
+      "hash": "a738d270cf852498efc873332bc5b073e271a7c00fb0c28c72cc26631828abd7"
+    }
+  },
+  "contract": {
+    "type": "directory",
+    "index.d.ts": {
+      "type": "file",
+      "size": 6290,
+      "hash": "0188e45bdf804e3b8b2df4e1484a8783329a71a9187186198fe14b3818bea7a7"
+    },
+    "index.js": {
+      "type": "file",
+      "size": 141960,
+      "hash": "a7fd02984e5a4a2f67f4c8b1ef8fff310d4f4401afd604310972f521913604ba"
+    },
+    "index.js.map": {
+      "type": "file",
+      "size": 4508,
+      "hash": "a3b0238af40bd1fee894a39977675607ccc24416656efab6c88f6facf831a1e6"
+    }
+  },
+  "zkir": {
+    "type": "directory",
+    "claim.bzkir": {
+      "type": "file",
+      "size": 3430,
+      "hash": "9ecbbba6e90aaede35351282b0c1e1234274f97f7dc429003c75775f192ae349"
+    },
+    "claim.zkir": {
+      "type": "file",
+      "size": 11871,
+      "hash": "3dad1e991cd1ca059cc5b7ed8af6d626df5e63bcd57b49c39bce9590727c8b0c"
+    },
+    "claimNullifier.bzkir": {
+      "type": "file",
+      "size": 317,
+      "hash": "569977409982f6f27d270b617ba531e14b1c859fedc10b41797b76d6dbff99e6"
+    },
+    "claimNullifier.zkir": {
+      "type": "file",
+      "size": 1354,
+      "hash": "f68c8cb4d773143488c7150460f3ff5346dcdb2c0898542dab8f1c72e47d5e9c"
+    },
+    "closeCampaign.bzkir": {
+      "type": "file",
+      "size": 562,
+      "hash": "7219119f689da9a59d03b8f46115d4de87a612ce379aceb0b88cd808dddf4270"
+    },
+    "closeCampaign.zkir": {
+      "type": "file",
+      "size": 2206,
+      "hash": "e0a4c79cc10a86de8aea1e9a9ef4a77cb6f61392d44c2ec98415dc1da59879e9"
+    },
+    "openCampaign.bzkir": {
+      "type": "file",
+      "size": 680,
+      "hash": "da26ed2ffb49649cbfdbbf76fe51c951a7005afa89d755947281218391c0d084"
+    },
+    "openCampaign.zkir": {
+      "type": "file",
+      "size": 2657,
+      "hash": "da42272584fdbfd77f93e2efdc9510ec399b7b4f4df9ada7e0ae16984452c99a"
+    },
+    "redeem.bzkir": {
+      "type": "file",
+      "size": 1517,
+      "hash": "6b2bebc0edb6bdf7086085c4bf9b072d4cec8c50f7c20805dd4315ccb9ea5839"
+    },
+    "redeem.zkir": {
+      "type": "file",
+      "size": 5588,
+      "hash": "8109c97031682fbf43778ab619d7461812eb7afcd4bd2ee83e5459d41ef4009c"
+    },
+    "registerCredential.bzkir": {
+      "type": "file",
+      "size": 1458,
+      "hash": "eaa935b20c4267441ba99862d88ae7a8dc70ac4b0c3fd9f65382e68331969b6c"
+    },
+    "registerCredential.zkir": {
+      "type": "file",
+      "size": 5281,
+      "hash": "3dc32f649bd5cc0e26126293cd38b3d7f088ef4fdbd90cacae0a61acfaa6c8e8"
+    },
+    "voucherCommitment.bzkir": {
+      "type": "file",
+      "size": 321,
+      "hash": "c6e900b8e13ffabcd43dfc3606c9a35fa331d0c31de5fd5f51a2c23caf640770"
+    },
+    "voucherCommitment.zkir": {
+      "type": "file",
+      "size": 1358,
+      "hash": "f2efe027bcd4420426d00d7cc551cde76ff30c91569e883e5259b1ff9407b74b"
+    }
+  },
+  "keys": {
+    "type": "directory",
+    "claim.prover": {
+      "type": "file",
+      "size": 22552182,
+      "hash": "d2306f125250cff60226546eee79839d6884932ee96c9ef1dd3de38807b62725"
+    },
+    "claim.verifier": {
+      "type": "file",
+      "size": 2121,
+      "hash": "a8a20b978e1e7ecdd9639dbb42dc2ec12cd409085ec42c606a66f97896f50842"
+    },
+    "claimNullifier.prover": {
+      "type": "file",
+      "size": 11276877,
+      "hash": "8c21c048b4b686d4a23f979f3df6cc1170ff72d9f18068564bf644ed749a2e05"
+    },
+    "claimNullifier.verifier": {
+      "type": "file",
+      "size": 2121,
+      "hash": "1c1a9378ffa0f2b4e57605da5db7da1044d12dfcf2fc3032ee1e6c621eba1a92"
+    },
+    "closeCampaign.prover": {
+      "type": "file",
+      "size": 11277122,
+      "hash": "1297c6e8d4907c28fbdbfeb6d8841f986bbb8212f78d77607d96966beaa2a30d"
+    },
+    "closeCampaign.verifier": {
+      "type": "file",
+      "size": 2121,
+      "hash": "21ebed01ce3ba0d153b4a779b7d0e1243423570b44ae1b1a3d62be0b20ce2279"
+    },
+    "openCampaign.prover": {
+      "type": "file",
+      "size": 11277240,
+      "hash": "69125d04c19c2c994b36471fbb628933e26b17fe2df81c82b403b39dda052345"
+    },
+    "openCampaign.verifier": {
+      "type": "file",
+      "size": 2121,
+      "hash": "21c571072904137fb6a2826a7789d039930c8914683e79e3ca888e0bbec178e1"
+    },
+    "redeem.prover": {
+      "type": "file",
+      "size": 11278077,
+      "hash": "bab41784e200638123721f65b6472c1cfe6f03f7fdb3e968b8fa7b39a90b244e"
+    },
+    "redeem.verifier": {
+      "type": "file",
+      "size": 2121,
+      "hash": "3aa72f5c0343db4738d68f79a33475f1ae5f80bed0a6fd78f9d361c5d61b9ce4"
+    },
+    "registerCredential.prover": {
+      "type": "file",
+      "size": 11278018,
+      "hash": "178375d9568dc85a2e3475da51bbbfdbe4116b653d1b78106d836e187dbec693"
+    },
+    "registerCredential.verifier": {
+      "type": "file",
+      "size": 2121,
+      "hash": "167ed904d018e845388a17000e721d1ce60bb69764b4eb9f52cfe7dec3d7c297"
+    },
+    "voucherCommitment.prover": {
+      "type": "file",
+      "size": 11276881,
+      "hash": "56af853c61067c58dbc48d6292f8f14e902bf63ae2086e687f872de007336044"
+    },
+    "voucherCommitment.verifier": {
+      "type": "file",
+      "size": 2121,
+      "hash": "2888dcc2e10bfb743df02c025f870abd028b54a614aaedb7fadc09074dfbe2df"
+    }
+  }
+}

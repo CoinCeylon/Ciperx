@@ -1,0 +1,56 @@
+name: Verify AidPass
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  application:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:ui
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aidpass-browser-evidence
+          path: |
+            docs/screenshots/
+            test-results/
+
+  midnight-local:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run contract:install
+      - run: npm run contract:compile
+      - run: npm run local:prepare
+      - run: npm run devnet:up
+      - run: npm run test:midnight
+      - run: node scripts/verify-audit.mjs docs/evidence/midnight-local.json
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: aidpass-midnight-transaction-evidence
+          path: docs/evidence/midnight-local.json
+      - run: npm run devnet:down
+        if: always()

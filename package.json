@@ -1,0 +1,68 @@
+{
+  "name": "ciperx-aidpass",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run",
+    "test:ui": "playwright test",
+    "contract:compile": "node scripts/compile.mjs",
+    "contract:install": "node scripts/install-compiler.mjs",
+    "test:midnight": "tsx scripts/midnight-e2e.ts",
+    "local:prepare": "node scripts/prepare-local.mjs",
+    "devnet:up": "node scripts/devnet.mjs up",
+    "devnet:down": "node scripts/devnet.mjs down",
+    "devnet:status": "node scripts/devnet.mjs status",
+    "server": "tsx server/index.ts",
+    "check": "npm run test && npm run build",
+    "format": "prettier --write src server tests scripts contracts/witnesses.ts *.ts *.json .github/workflows/*.yml"
+  },
+  "dependencies": {
+    "@meshsdk/core": "2.0.1",
+    "@midnight-ntwrk/compact-runtime": "0.22.0",
+    "@midnightntwrk/midnight-js-contracts": "6.0.0",
+    "@midnightntwrk/midnight-js-http-client-proof-provider": "6.0.0",
+    "@midnightntwrk/midnight-js-indexer-public-data-provider": "6.0.0",
+    "@midnightntwrk/midnight-js-node-zk-config-provider": "6.0.0",
+    "@midnightntwrk/midnight-js-protocol": "6.0.0",
+    "@midnightntwrk/midnight-js-types": "6.0.0",
+    "@midnightntwrk/testkit-js": "6.0.0",
+    "@midnightntwrk/wallet-sdk": "2.0.1",
+    "express": "^5.2.1",
+    "lucide-react": "^0.577.0",
+    "pino": "^9.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "rxjs": "^7.8.2",
+    "ws": "^8.23.2"
+  },
+  "overrides": {
+    "@connectrpc/connect-node": {
+      "undici": "^6.29.1"
+    },
+    "@fastify/busboy": "^3.2.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/ws": "^8.18.2",
+    "@vitejs/plugin-react": "^5.1.4",
+    "prettier": "^3.10.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1",
+    "vite-plugin-node-polyfills": "^0.28.0",
+    "vite-plugin-wasm": "^3.5.0",
+    "vitest": "^4.1.0"
+  }
+}

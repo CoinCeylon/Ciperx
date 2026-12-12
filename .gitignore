@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.private/
+.tools/
+.reference/
+coverage/
+playwright-report/
+test-results/
+*.log
+*.tsbuildinfo
+contracts/managed/aidpass/keys/
+contracts/managed/aidpass/zkir/
+.DS_Store
