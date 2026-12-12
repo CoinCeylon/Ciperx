@@ -15,7 +15,7 @@ export async function auditMetadata(snapshot: PublicSnapshot) {
     contract: snapshot.contractAddress ?? '',
   };
   return {
-    app: 'CiperX AidPass',
+    app: 'CipherX AidPass',
     version: 1,
     mode: snapshot.mode,
     campaign: snapshot.campaign,

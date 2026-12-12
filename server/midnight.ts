@@ -1,3 +1,4 @@
+import './env';
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { WebSocket } from 'ws';

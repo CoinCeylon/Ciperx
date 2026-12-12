@@ -402,7 +402,7 @@ export default function App() {
             <ShieldCheck size={27} strokeWidth={1.7} />
           </div>
           <div>
-            AidPass<span>BY CIPERX</span>
+            AidPass<span>BY CIPHERX</span>
           </div>
         </a>
         <div className="workspace">
@@ -448,7 +448,7 @@ export default function App() {
           <div className="sidebar-footer">
             <span className="little-logo">C</span>
             <div>
-              CiperX<small>Built for UniHack 2026</small>
+              CipherX<small>Built for UniHack 2026</small>
             </div>
             <span className="version">v0.1</span>
           </div>
@@ -1311,7 +1311,7 @@ export default function App() {
           <footer className="main-footer">
             <span>
               <ShieldCheck size={14} />
-              AidPass by CiperX
+              AidPass by CipherX
             </span>
             <span>
               Built on Midnight & Cardano <span className="footer-dot">·</span> Test networks only

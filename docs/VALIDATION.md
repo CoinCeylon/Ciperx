@@ -23,3 +23,19 @@ The dependency audit after patching the old SDK HTTP transport reported **zero h
 Build warnings relate to generated source-map paths, third-party annotation comments, the browser VM compatibility shim, and the large optional Cardano SDK chunk. The Cardano bundle is loaded on demand. The principal application bundle and Compact WASM load independently of it.
 
 No performance savings, customer commitments, independent audit certification, or real-world meal delivery are claimed by these technical checks. The demo video remains deferred.
+
+## Final-guidelines audit — 13 December 2026
+
+The organiser's final email was checked against the repository. The README now directly contains the overview, key features, target audience, technical stack and chain integration, viability/sustainability, complete setup paths, configuration and test commands, and an explicit demo-video status section. Team branding and the roster use the confirmed spelling **CipherX**; the assigned repository remains `CoinCeylon/Ciperx`.
+
+A fresh export of the staged source was made under ignored `.tools/submission-check-20261213/`. Before installation it contained no `node_modules`, `.env`, `.private`, downloaded compiler, or `dist` output. From that copy:
+
+- `npm ci` passed using the repository lockfile.
+- `npm run check` passed all 7 unit tests, TypeScript, and the production build.
+- `npm run test:ui` passed all 3 browser workflows against that fresh production build on port 4183, with server reuse disabled. It did not test the older app running on port 4173.
+- The optional `.env` loader was separately checked: file settings load, while existing shell variables take precedence.
+- The Windows Docker helper detected the existing Ubuntu engine and reported all three local services healthy. It now also prefers a ready native Docker CLI, supporting Docker Desktop's Linux-container path.
+
+Updated screenshots were produced by the fresh-copy browser tests. The full Midnight integration is also checked by the GitHub Actions workflow from a clean Linux runner; the contract and protocol are unchanged by this documentation/setup audit.
+
+**Remaining submission gap: no demo video or accessible video link has been committed.** Screenshots and transaction JSON are evidence, not a replacement for that requirement. The maintainer's push access is confirmed; other members' invite acceptance remains unverified without their GitHub usernames.

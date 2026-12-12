@@ -27,4 +27,5 @@ The Cardano step is separate: use a wallet funded on Preprod to anchor an aggreg
 - **Can the issuer cheat?** It can issue duplicate human credentials. Contract-level uniqueness is per credential; real enrolment requires governance and deduplication.
 - **Does redemption prove a meal was served?** No. It proves the authorised merchant redeemed a valid unspent voucher. Physical delivery needs operational checks.
 - **Is everyone anonymous?** No absolute claim: timing, wallet payer, and small cohorts can expose information.
-- **What is still needed?** Video, registered team details, independent clients/access control, recovery/revocation, real user validation, and production security work.
+- **What is still needed for submission?** An accessible demo video link in README before the deadline. The registered CipherX team roster is already included.
+- **What is still needed for real-world deployment?** Independent clients/access control, recovery/revocation, real user validation, and production security work.
