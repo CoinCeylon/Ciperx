@@ -22,3 +22,9 @@ through Google Fonts; the application includes system-font fallbacks.
 Workshop presentation decks belong to their respective authors and are not
 redistributed with this repository. No affiliation, sponsor commitment, verified
 pilot, or institutional endorsement is claimed.
+
+The demo video records the actual application with synthetic profiles. Standard
+Microsoft Zira system speech provides synthesized narration; no individual voice
+is cloned. Chapter labels, captions and pointer highlights are presentation aids.
+Private bearer voucher text is concealed, long proof waits are condensed where
+labelled, and some frames are held for narration. See docs/demo/TRANSCRIPT.md.

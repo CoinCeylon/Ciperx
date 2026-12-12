@@ -1,0 +1,215 @@
+1
+00:00:00,081 --> 00:00:03,452
+Meet Aid Pass, built by Cipher X at the University of Peradeniya for
+
+2
+00:00:03,452 --> 00:00:05,539
+Uni Hack twenty twenty six.
+
+3
+00:00:05,539 --> 00:00:10,037
+Students can claim sponsored meals without turning personal documents into public records.
+
+4
+00:00:10,037 --> 00:00:12,942
+All profiles and meal values shown are demonstration data.
+
+5
+00:00:14,760 --> 00:00:17,257
+A welfare office approves eligibility.
+
+6
+00:00:17,257 --> 00:00:19,667
+A campus canteen accepts vouchers.
+
+7
+00:00:19,667 --> 00:00:21,593
+A sponsor funds the meals.
+
+8
+00:00:21,593 --> 00:00:25,524
+This dashboard brings them together, showing programme limits, approved credentials,
+
+9
+00:00:25,524 --> 00:00:30,183
+claims, and redemptions. The illustrated allocation is not a payment contract or deposited
+
+10
+00:00:30,183 --> 00:00:30,762
+money.
+
+11
+00:00:32,601 --> 00:00:37,040
+Here we create a demonstration round, approve one credential, and open it.
+
+12
+00:00:37,040 --> 00:00:41,831
+Enrolment then freezes. The issuer checks real world eligibility privately.
+
+13
+00:00:41,831 --> 00:00:46,372
+The contract stores a commitment, not a name, student identity document, or income
+
+14
+00:00:46,372 --> 00:00:46,952
+record.
+
+15
+00:00:48,762 --> 00:00:52,055
+Next we connect to an already deployed Midnight local network.
+
+16
+00:00:52,055 --> 00:00:56,056
+This mode generates real zero knowledge proofs, submits transactions, and reads confirmed
+
+17
+00:00:56,056 --> 00:01:00,120
+state from the indexer. The sandbox we just used runs contract checks without
+
+18
+00:01:00,120 --> 00:01:01,417
+creating network proofs.
+
+19
+00:01:03,241 --> 00:01:06,382
+First, an unapproved applicant tries to claim.
+
+20
+00:01:06,382 --> 00:01:10,327
+The request fails. A student cannot make themselves eligible by filling in a
+
+21
+00:01:10,327 --> 00:01:14,329
+form. They must prove membership in the issuer approved list.
+
+22
+00:01:14,329 --> 00:01:16,597
+No voucher is created by this rejected attempt.
+
+23
+00:01:18,403 --> 00:01:20,854
+Now an approved credential claims a meal.
+
+24
+00:01:20,854 --> 00:01:24,043
+The local proof server proves knowledge of the credential secret and its membership
+
+25
+00:01:24,043 --> 00:01:28,163
+path. A round specific nullifier prevents repeat use.
+
+26
+00:01:28,163 --> 00:01:31,320
+Only a claim reference and voucher commitment become public.
+
+27
+00:01:31,320 --> 00:01:33,491
+The view refreshes after transaction confirmation.
+
+28
+00:01:35,321 --> 00:01:39,939
+Trying again is rejected. Changing the voucher secret would not create another entitlement,
+
+29
+00:01:39,939 --> 00:01:43,094
+because the nullifier is bound to the credential and this round.
+
+30
+00:01:43,094 --> 00:01:46,892
+This protection is enforced by the contract, not just by a disabled button.
+
+31
+00:01:48,721 --> 00:01:52,370
+The student shares a private bearer voucher with the authorised canteen.
+
+32
+00:01:52,370 --> 00:01:54,781
+We conceal its payload in this recording.
+
+33
+00:01:54,781 --> 00:01:58,665
+Redemption requires the merchant's authorisation and the correct voucher secret.
+
+34
+00:01:58,665 --> 00:02:02,177
+Another real proof is submitted, and the ledger records the voucher as spent.
+
+35
+00:02:04,001 --> 00:02:08,351
+A second redemption fails. This establishes that an authorised merchant accepted one
+
+36
+00:02:08,351 --> 00:02:13,055
+valid, unspent voucher. Physical meal delivery still needs operational checks;
+
+37
+00:02:13,055 --> 00:02:15,492
+the blockchain alone cannot prove that food was served.
+
+38
+00:02:17,321 --> 00:02:21,708
+The public audit shows updated totals, transaction references, and the deployed contract
+
+39
+00:02:21,708 --> 00:02:27,281
+address. Its export excludes student names, credential secrets, and voucher payloads.
+
+40
+00:02:27,281 --> 00:02:31,357
+These are local network transactions, so they do not have public explorer links.
+
+41
+00:02:33,161 --> 00:02:37,254
+The application also includes an optional Cardano Preprod audit receipt, approved through
+
+42
+00:02:37,254 --> 00:02:42,375
+a funded test wallet. This recording does not claim a completed Cardano transaction.
+
+43
+00:02:42,375 --> 00:02:45,018
+The receipt anchors an application reported snapshot;
+
+44
+00:02:45,018 --> 00:02:47,367
+it does not independently verify Midnight proofs.
+
+45
+00:02:49,201 --> 00:02:53,427
+Our proposed first pilot connects one welfare office, one canteen, one sponsor, and
+
+46
+00:02:53,427 --> 00:02:56,771
+twenty consenting students. Sponsors fund meals;
+
+47
+00:02:56,771 --> 00:02:59,706
+a programme administration fee supports operation.
+
+48
+00:02:59,706 --> 00:03:04,152
+We would measure completion rates, reconciliation effort, and privacy understanding.
+
+49
+00:03:04,152 --> 00:03:07,821
+These are pilot assumptions, not secured partnerships or measured results.
+
+50
+00:03:09,641 --> 00:03:13,961
+The public repository includes source code, installation instructions, automated tests,
+
+51
+00:03:13,961 --> 00:03:15,933
+and real local chain evidence.
+
+52
+00:03:15,933 --> 00:03:18,874
+Cipher X, University of Peradeniya.
+
+53
+00:03:18,874 --> 00:03:22,573
+Aid Pass brings accountability to the programme, while keeping dignity at the centre
+
+54
+00:03:22,573 --> 00:03:23,576
+of student support.

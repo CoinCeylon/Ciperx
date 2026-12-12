@@ -22,7 +22,7 @@ The dependency audit after patching the old SDK HTTP transport reported **zero h
 
 Build warnings relate to generated source-map paths, third-party annotation comments, the browser VM compatibility shim, and the large optional Cardano SDK chunk. The Cardano bundle is loaded on demand. The principal application bundle and Compact WASM load independently of it.
 
-No performance savings, customer commitments, independent audit certification, or real-world meal delivery are claimed by these technical checks. The demo video remains deferred.
+No performance savings, customer commitments, independent audit certification, or real-world meal delivery are claimed by these technical checks. The demo video was deferred at this initial verification; see the later demo completion record below.
 
 ## Final-guidelines audit — 13 December 2026
 
@@ -38,4 +38,18 @@ A fresh export of the staged source was made under ignored `.tools/submission-ch
 
 Updated screenshots were produced by the fresh-copy browser tests. The full Midnight integration is also checked by the GitHub Actions workflow from a clean Linux runner; the contract and protocol are unchanged by this documentation/setup audit.
 
-**Remaining submission gap: no demo video or accessible video link has been committed.** Screenshots and transaction JSON are evidence, not a replacement for that requirement. The maintainer's push access is confirmed; other members' invite acceptance remains unverified without their GitHub usernames.
+At this audit point, the remaining submission gap was the missing demo video. The subsequent completion record below supersedes that gap. The maintainer's push access is confirmed; other members' invite acceptance remains unverified without their GitHub usernames.
+
+## Demo completion — 13 December 2026
+
+The [narrated demo](demo/aidpass-demo.mp4) is an actual application recording, 205.4 seconds (3:25), H.264/AAC at 1920 × 1080 and 25 fps. It is accompanied by English subtitles, a transcript, a poster, and recording notes. The README links directly to this public-repository MP4, an alternative format accepted by the final organiser email.
+
+The recorded round started with three approved credentials and zero claims/redemptions. Browser-operated real Midnight proofs confirmed one claim and one merchant redemption. Unapproved claiming, duplicate claiming, and repeated redemption failed without changing the respective totals. [Evidence from this recording](demo/midnight-demo-evidence.json) includes the separate local contract address and two confirmed transaction references. The exported public report passed `verify-audit.mjs` with six contiguous activity records and consistent totals.
+
+During recording review, nested SDK rejections were found to produce vague network feedback. The service now inspects a bounded set of cause links and returns fixed public messages, without returning SDK payloads. Three additional tests cover nested eligibility/duplicate errors, private-message suppression, cycles, and getter avoidance. The live unapproved request also returned the intended fixed message.
+
+After this update, `npm run check` passed **10 unit tests**, TypeScript and the production build. All **3 browser workflows** passed against a separate production preview on port 4184 with server reuse disabled. The six-check Midnight integration remains in CI; the protocol itself was not changed for the video.
+
+Sampled raw and rendered frames were inspected, including real confirmations, rejection notices, audit totals, and concealed voucher text. The complete MP4 decoded without errors. Its audio stream is present and non-silent; a technical volume check measured −16.7 dB mean and −1.3 dB maximum. This is a technical check, not a claim of human listening review. Narration is standard synthesized system speech. Proof waits are condensed where labelled and some frames are held for narration; no confirmation is fabricated. Cardano signing is not shown.
+
+Final MP4 SHA-256: `15ef454ee9534ffbf55772fb09747de9c711d5176543667e4a1a31f0ef9874cb`.

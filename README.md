@@ -6,7 +6,7 @@ Built for **UniHack Sri Lanka 2026**: Blockchain for Real-World Adoption. Tracks
 
 **Registered team: CipherX, University of Peradeniya.** The organiser-assigned repository keeps its existing name, `CoinCeylon/Ciperx`.
 
-**Submission status:** source code, setup instructions, tests, and the written requirements are included. **The required demo video link is still missing.** See [Demo video](#demo-video-required).
+**Submission artifacts:** source code, setup instructions, automated tests, team details, and a narrated **3:25 demo video** are included. [Watch or download the demo](https://github.com/CoinCeylon/Ciperx/raw/refs/heads/main/docs/demo/aidpass-demo.mp4).
 
 Final submission is the contents of this repository: **no separate form or portal**. All code, README updates, and the video link must be committed before **Monday, 14 December 2026, 12:00 noon Sri Lanka time (UTC+05:30)**.
 
@@ -183,7 +183,7 @@ node scripts/verify-audit.mjs path/to/aidpass-public-audit.json
 
 The audit verifier checks the event chain and count consistency. Authenticity requires comparing the exported digest with a trusted chain receipt; a standalone checksum is not proof that an issuer is honest.
 
-Expected results: **7 unit tests**, **3 browser workflows**, and **6 real Midnight integration checks** pass. The Midnight test is a separate step requiring the running containers and compiled proof assets. Browser tests require the production build first and use port 4173. To prevent accidentally testing an older preview during an independent review, stop it first or set `AIDPASS_TEST_PORT` to another free local port (for example, `$env:AIDPASS_TEST_PORT='4183'` in PowerShell).
+Expected results: **10 unit tests**, **3 browser workflows**, and **6 real Midnight integration checks** pass. Unit tests include private contract rules and safe handling of nested SDK errors. The Midnight test is a separate step requiring the running containers and compiled proof assets. Browser tests require the production build first and use port 4173. To prevent accidentally testing an older preview during an independent review, stop it first or set `AIDPASS_TEST_PORT` to another free local port (for example, `$env:AIDPASS_TEST_PORT='4183'` in PowerShell).
 
 If setup fails:
 
@@ -196,11 +196,15 @@ If setup fails:
 
 Generated-source-map and third-party bundle warnings are documented in [validation](docs/VALIDATION.md); inspect exit status and test summaries to distinguish warnings from failures.
 
-## Demo video (required)
+## Demo video
 
-**No demo video or video link has been added yet. This requirement is not met.** A 2-4 minute recording should show working software, explain the problem, demonstrate the claim/redeem flow and rejection cases, and clearly identify sandbox versus real Midnight execution.
+[![Watch the AidPass demo: help, without the spotlight](docs/demo/poster.jpg)](https://github.com/CoinCeylon/Ciperx/raw/refs/heads/main/docs/demo/aidpass-demo.mp4)
 
-The organiser prefers an accessible unlisted YouTube link; other accessible formats are accepted. Add the actual working link here and commit it before the submission deadline. Do not substitute screenshots, transaction JSON, this walkthrough, or a placeholder URL for a video.
+**[Watch or download the 3:25 demo (MP4, 1080p)](https://github.com/CoinCeylon/Ciperx/raw/refs/heads/main/docs/demo/aidpass-demo.mp4).** The public repository hosts the actual video file, with no sign-in required. This uses the organiser's accepted alternative to YouTube. If your browser downloads it, open the downloaded MP4 in a video player.
+
+The narrated recording shows issuer approval in the sandbox, then real Midnight local-devnet claim and redemption proofs, unapproved/duplicate rejection cases, and the public audit. Sandbox and network execution are labelled. Private voucher text is concealed; condensed proof waits are labelled. Cardano signing is not demonstrated. The proposed pilot and payer model are explained without claiming partnerships.
+
+[English subtitles](docs/demo/aidpass-demo.srt) · [Transcript, chapters, and recording notes](docs/demo/TRANSCRIPT.md) · [Public local-chain evidence from this recording](docs/demo/midnight-demo-evidence.json).
 
 ## Architecture and adoption
 
@@ -226,4 +230,4 @@ The first proposed deployment involves one welfare office, one campus canteen, a
 
 The AidPass protocol, Compact contract, application, tests, and adoption design were developed for this submission. Official Midnight examples informed the SDK wiring and local network configuration; Mesh supplies Cardano wallet and transaction tooling. See [NOTICE](NOTICE) for attribution. The repository is licensed under [Apache 2.0](LICENSE). AI-assisted implementation is disclosed in NOTICE.
 
-No source presentation decks, private credentials, proving-key downloads, or personal wallet keys are included in this repository. The demo video is intentionally deferred at the project owner's request and remains required before final competition submission.
+No source presentation decks, private credentials, proving-key downloads, or personal wallet keys are included in this repository. The demo uses synthetic profiles and a standard synthesized narration voice; its production notes disclose presentation edits.

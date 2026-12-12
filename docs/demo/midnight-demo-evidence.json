@@ -1,0 +1,35 @@
+{
+  "recordedAt": "2026-12-12T19:35:24.867Z",
+  "network": "Midnight local devnet (undeployed)",
+  "contractAddress": "c7cd8fc13fd601c9deec9e8eef538e166ef61e07b53fde08cdea53c37c5a7861",
+  "before": {
+    "issued": 3,
+    "claimed": 0,
+    "redeemed": 0
+  },
+  "after": {
+    "issued": 3,
+    "claimed": 1,
+    "redeemed": 1
+  },
+  "checks": {
+    "unapprovedRejected": true,
+    "claimConfirmed": true,
+    "duplicateClaimRejected": true,
+    "redemptionConfirmed": true,
+    "repeatedRedemptionRejected": true
+  },
+  "confirmedTransactions": [
+    {
+      "action": "claim",
+      "txHash": "0016466825383b350c0e8925b36e00634411c2125e677dd4eeb1a4074568a8e401",
+      "at": "2026-12-12T19:33:38.462Z"
+    },
+    {
+      "action": "redeem",
+      "txHash": "00b3ad496a30e8c6a0ae70b4b33f341708ce370238c9a7ab46872bc0a1e0bd842f",
+      "at": "2026-12-12T19:34:08.477Z"
+    }
+  ],
+  "privateVoucherPayload": "Concealed in the recording; not exported."
+}

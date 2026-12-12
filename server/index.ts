@@ -1,6 +1,7 @@
 import express from 'express';
 import { AidPassNetwork } from './midnight';
 import type { Action } from '../src/lib/types';
+import { publicContractError } from './errors';
 
 const app = express();
 app.disable('x-powered-by');
@@ -64,23 +65,7 @@ app.post('/api/action', async (req, res) => {
   try {
     res.json(await network.action(action as Action, studentId, value));
   } catch (error) {
-    // Do not serialize SDK error causes: they can contain private witness data.
-    const message = error instanceof Error ? error.message : '';
-    const known = [
-      'already claimed',
-      'already redeemed',
-      'not in the approved',
-      'invalid voucher secret',
-      'not open',
-      'capacity reached',
-      'registration is closed',
-      'different round',
-    ];
-    res.status(400).json({
-      error: known.find((text) => message.includes(text))
-        ? message.slice(0, 220)
-        : 'Contract call failed. Check local network availability and the programme rules.',
-    });
+    res.status(400).json({ error: publicContractError(error) });
   } finally {
     busy = false;
   }
