@@ -31,6 +31,8 @@ npm run dev
 
 Open **http://127.0.0.1:5173**.
 
+This quick start opens **Local sandbox**. To switch to **Midnight devnet**, first complete [Run the real Midnight integration](#run-the-real-midnight-integration) and keep `npm run server` running in a second terminal.
+
 1. Open **My AidPass**, select Nethmi, and claim a voucher.
 2. Try claiming again: the contract rejects it.
 3. Select the unregistered applicant and attempt a claim: it fails.
@@ -214,7 +216,6 @@ The walkthrough covers credential approval, a meal claim, duplicate protection, 
 - [Recorded validation and its limits](docs/VALIDATION.md)
 - [Submission checklist](docs/SUBMISSION.md)
 - [Working-software walkthrough](docs/WALKTHROUGH.md)
-- [Presenter guide](docs/PRESENTER-GUIDE.md) and [demo script](docs/DEMO-SCRIPT.md)
 
 The first proposed deployment involves one welfare office, one campus canteen, and one CSR or NGO sponsor. Sponsors fund meals; a programme administration subscription funds operation. These are adoption hypotheses, not claimed customer commitments.
 
