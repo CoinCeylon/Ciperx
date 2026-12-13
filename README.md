@@ -2,13 +2,13 @@
 
 **Help, without the spotlight.** Private eligibility, one-time meal vouchers, and accountable student assistance.
 
-Built for **UniHack Sri Lanka 2026**: Blockchain for Real-World Adoption. Tracks: Privacy & Trusted Applications; Governance & Social Impact.
+Built by **CipherX at the University of Peradeniya** for **UniHack Sri Lanka 2026**.
 
-**Registered team: CipherX, University of Peradeniya.** The organiser-assigned repository keeps its existing name, `CoinCeylon/Ciperx`.
+AidPass helps universities run sponsored meal programmes without sharing students' personal documents with canteens or donors. A welfare office approves eligibility, students claim a meal voucher, and an authorised canteen redeems it once. Sponsors can follow the programme's totals through a public audit.
 
-**Submission artifacts:** source code, setup instructions, automated tests, team details, and a narrated **3:25 demo video** are included. [Watch or download the demo](https://github.com/CoinCeylon/Ciperx/raw/refs/heads/main/docs/demo/aidpass-demo.mp4).
+**Theme:** Blockchain for Real-World Adoption. **Tracks:** Privacy & Trusted Applications; Governance & Social Impact.
 
-Final submission is the contents of this repository: **no separate form or portal**. All code, README updates, and the video link must be committed before **Monday, 14 December 2026, 12:00 noon Sri Lanka time (UTC+05:30)**.
+[Watch the demo](https://github.com/CoinCeylon/Ciperx/raw/refs/heads/main/docs/demo/aidpass-demo.mp4) · [Run locally](#try-it-in-two-minutes) · [How it works](docs/ARCHITECTURE.md)
 
 ![AidPass programme overview](docs/screenshots/overview.png)
 
@@ -200,9 +200,9 @@ Generated-source-map and third-party bundle warnings are documented in [validati
 
 [![Watch the AidPass demo: help, without the spotlight](docs/demo/poster.jpg)](https://github.com/CoinCeylon/Ciperx/raw/refs/heads/main/docs/demo/aidpass-demo.mp4)
 
-**[Watch or download the 3:25 demo (MP4, 1080p)](https://github.com/CoinCeylon/Ciperx/raw/refs/heads/main/docs/demo/aidpass-demo.mp4).** The public repository hosts the actual video file, with no sign-in required. This uses the organiser's accepted alternative to YouTube. If your browser downloads it, open the downloaded MP4 in a video player.
+**[Watch the demo](https://github.com/CoinCeylon/Ciperx/raw/refs/heads/main/docs/demo/aidpass-demo.mp4)** — 3:25, MP4, 1080p. If your browser downloads the file, open it in a video player.
 
-The narrated recording shows issuer approval in the sandbox, then real Midnight local-devnet claim and redemption proofs, unapproved/duplicate rejection cases, and the public audit. Sandbox and network execution are labelled. Private voucher text is concealed; condensed proof waits are labelled. Cardano signing is not demonstrated. The proposed pilot and payer model are explained without claiming partnerships.
+The walkthrough covers credential approval, a meal claim, duplicate protection, canteen redemption, and the public audit. It starts in the sandbox, then moves to a Midnight local devnet for real proofs and transactions.
 
 [English subtitles](docs/demo/aidpass-demo.srt) · [Transcript, chapters, and recording notes](docs/demo/TRANSCRIPT.md) · [Public local-chain evidence from this recording](docs/demo/midnight-demo-evidence.json).
 
@@ -214,6 +214,7 @@ The narrated recording shows issuer approval in the sandbox, then real Midnight 
 - [Recorded validation and its limits](docs/VALIDATION.md)
 - [Submission checklist](docs/SUBMISSION.md)
 - [Working-software walkthrough](docs/WALKTHROUGH.md)
+- [Presenter guide](docs/PRESENTER-GUIDE.md) and [demo script](docs/DEMO-SCRIPT.md)
 
 The first proposed deployment involves one welfare office, one campus canteen, and one CSR or NGO sponsor. Sponsors fund meals; a programme administration subscription funds operation. These are adoption hypotheses, not claimed customer commitments.
 
