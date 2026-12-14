@@ -1,4 +1,6 @@
-# AidPass demo transcript
+# Earlier AidPass local-devnet recording: transcript
+
+The team's main demo is [on YouTube](https://youtu.be/vgbrB59jZGM). The transcript, captions and production notes below apply to the earlier MP4 recording only.
 
 [Watch or download the narrated demo](https://github.com/CoinCeylon/Ciperx/raw/refs/heads/main/docs/demo/aidpass-demo.mp4). Length: 3:25; 1920 × 1080, 25 fps, English narration with burned-in captions.
 

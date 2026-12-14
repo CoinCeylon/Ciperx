@@ -40,9 +40,9 @@ Updated screenshots were produced by the fresh-copy browser tests. The full Midn
 
 At this audit point, the remaining submission gap was the missing demo video. The subsequent completion record below supersedes that gap. The maintainer's push access is confirmed; other members' invite acceptance remains unverified without their GitHub usernames.
 
-## Demo completion — 13 December 2026
+## Earlier generated recording — 13 December 2026
 
-The [narrated demo](demo/aidpass-demo.mp4) is an actual application recording, 205.4 seconds (3:25), H.264/AAC at 1920 × 1080 and 25 fps. It is accompanied by English subtitles, a transcript, a poster, and recording notes. The README links directly to this public-repository MP4, an alternative format accepted by the final organiser email.
+The [earlier narrated demo](demo/aidpass-demo.mp4) is an actual application recording, 205.4 seconds (3:25), H.264/AAC at 1920 × 1080 and 25 fps. It is accompanied by English subtitles, a transcript, a poster, and recording notes. These assets belong to that recording; the README now features the team's own YouTube presentation.
 
 The recorded round started with three approved credentials and zero claims/redemptions. Browser-operated real Midnight proofs confirmed one claim and one merchant redemption. Unapproved claiming, duplicate claiming, and repeated redemption failed without changing the respective totals. [Evidence from this recording](demo/midnight-demo-evidence.json) includes the separate local contract address and two confirmed transaction references. The exported public report passed `verify-audit.mjs` with six contiguous activity records and consistent totals.
 
@@ -53,3 +53,11 @@ After this update, `npm run check` passed **10 unit tests**, TypeScript and the 
 Sampled raw and rendered frames were inspected, including real confirmations, rejection notices, audit totals, and concealed voucher text. The complete MP4 decoded without errors. Its audio stream is present and non-silent; a technical volume check measured −16.7 dB mean and −1.3 dB maximum. This is a technical check, not a claim of human listening review. Narration is standard synthesized system speech. Proof waits are condensed where labelled and some frames are held for narration; no confirmation is fabricated. Cardano signing is not shown.
 
 Final MP4 SHA-256: `15ef454ee9534ffbf55772fb09747de9c711d5176543667e4a1a31f0ef9874cb`.
+
+## Final email and team video — 14 December 2026
+
+The final organiser reminder was checked against the repository: source and dependency files, the required project description and sustainability sections, installation/configuration/run/test instructions, and a working demo link are present. The README's main video is now [the team's YouTube recording](https://youtu.be/vgbrB59jZGM). Earlier recording assets remain labelled separately.
+
+Anonymous YouTube checks returned the title `demo CipherX`, channel `Kenula Ranasinghe`, playback status `OK`, `isPrivate: false`, and `isUnlisted: true`. YouTube reported a length of 270 seconds. No claim is made here to have reviewed the recording's full audiovisual content. The kickoff deck's 2-4 minute guidance is recorded in the submission checklist.
+
+The last source revision's [GitHub verification run](https://github.com/CoinCeylon/Ciperx/actions/runs/49143430720) passed both the application and real Midnight integration jobs. This update changes documentation and video links only. Presenter notes remain outside the tracked repository.

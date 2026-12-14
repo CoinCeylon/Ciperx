@@ -1,6 +1,8 @@
 # Working-software walkthrough
 
-[Watch or download the 3:25 narrated demo](https://github.com/CoinCeylon/Ciperx/raw/refs/heads/main/docs/demo/aidpass-demo.mp4). [Transcript, chapter times and production notes](demo/TRANSCRIPT.md) explain the recording. The steps below also let judges inspect the software interactively.
+[Watch the team's demo on YouTube](https://youtu.be/vgbrB59jZGM). The steps below also let judges inspect the software interactively.
+
+The earlier [3:25 local-devnet recording](demo/aidpass-demo.mp4) has separate [transcript and production notes](demo/TRANSCRIPT.md).
 
 ## A short review path
 

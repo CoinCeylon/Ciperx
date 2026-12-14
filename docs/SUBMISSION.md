@@ -14,7 +14,7 @@ Theme: Blockchain for Real-World Adoption. Intended tracks: Privacy & Trusted Ap
 | Testnet/local devnet only | Midnight loopback local chain; Cardano Preprod-only adapter |
 | No private credentials in Git | .gitignore excludes .env, .private, tooling, node_modules, proof-key downloads |
 | Tests and actual transaction evidence | `tests/`, `docs/evidence/midnight-local.json` after the recorded integration run |
-| Accessible 2-4 minute demo video link in README | 3:25 narrated MP4 hosted in this public repository; direct link and poster in README; subtitles and transcript included |
+| Accessible demo video link in README | [Team demo on YouTube](https://youtu.be/vgbrB59jZGM), unlisted; an earlier 3:25 local-devnet recording is also linked |
 | Registered team details | CipherX, University of Peradeniya; four-member roster in README |
 
 The final organiser email requires all source, README content, and demo links to be committed to the assigned repository by **Monday, 14 December 2026, 12:00 noon, Sri Lanka time (UTC+05:30)**. No changes are accepted after that cutoff. A completed README is sufficient; no separate document or submission form is required. The deck requires 2-5 students from one university and original work.
@@ -31,4 +31,4 @@ The connected maintainer account has push access to the public `CoinCeylon/Ciper
 
 ## Audit conclusion
 
-The requested source, README sections, team details, and accessible demo video are included. Verification and its limits are recorded in VALIDATION.md. The video link points to the actual MP4 committed under `docs/demo/`, using the organiser's accepted alternative to YouTube. There is no separate Google Form or portal to complete. Other members' invitation acceptance remains an administrative check that cannot be established without their GitHub usernames.
+The repository includes the source, dependencies, required README sections, setup and test instructions, and the team's unlisted YouTube demo. Verification and its limits are recorded in VALIDATION.md. The main team video is approximately 4:30; the kickoff deck suggested 2-4 minutes, and the earlier 3:25 recording remains available. There is no separate Google Form or portal to complete. Other members' invitation acceptance cannot be established without their GitHub usernames.

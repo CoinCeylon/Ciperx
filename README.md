@@ -8,7 +8,7 @@ AidPass helps universities run sponsored meal programmes without sharing student
 
 **Theme:** Blockchain for Real-World Adoption. **Tracks:** Privacy & Trusted Applications; Governance & Social Impact.
 
-[Watch the demo](https://github.com/CoinCeylon/Ciperx/raw/refs/heads/main/docs/demo/aidpass-demo.mp4) · [Run locally](#try-it-in-two-minutes) · [How it works](docs/ARCHITECTURE.md)
+[Watch our demo on YouTube](https://youtu.be/vgbrB59jZGM) · [Run locally](#try-it-in-two-minutes) · [How it works](docs/ARCHITECTURE.md)
 
 ![AidPass programme overview](docs/screenshots/overview.png)
 
@@ -200,13 +200,11 @@ Generated-source-map and third-party bundle warnings are documented in [validati
 
 ## Demo video
 
-[![Watch the AidPass demo: help, without the spotlight](docs/demo/poster.jpg)](https://github.com/CoinCeylon/Ciperx/raw/refs/heads/main/docs/demo/aidpass-demo.mp4)
+[**Watch the AidPass demo on YouTube**](https://youtu.be/vgbrB59jZGM)
 
-**[Watch the demo](https://github.com/CoinCeylon/Ciperx/raw/refs/heads/main/docs/demo/aidpass-demo.mp4)** — 3:25, MP4, 1080p. If your browser downloads the file, open it in a video player.
+Presented by Kenula Ranasinghe for CipherX, University of Peradeniya.
 
-The walkthrough covers credential approval, a meal claim, duplicate protection, canteen redemption, and the public audit. It starts in the sandbox, then moves to a Midnight local devnet for real proofs and transactions.
-
-[English subtitles](docs/demo/aidpass-demo.srt) · [Transcript, chapters, and recording notes](docs/demo/TRANSCRIPT.md) · [Public local-chain evidence from this recording](docs/demo/midnight-demo-evidence.json).
+An earlier [3:25 local-devnet walkthrough](docs/demo/aidpass-demo.mp4) is also available, with its [subtitles](docs/demo/aidpass-demo.srt), [transcript](docs/demo/TRANSCRIPT.md), and [transaction evidence](docs/demo/midnight-demo-evidence.json).
 
 ## Architecture and adoption
 
@@ -232,4 +230,4 @@ The first proposed deployment involves one welfare office, one campus canteen, a
 
 The AidPass protocol, Compact contract, application, tests, and adoption design were developed for this submission. Official Midnight examples informed the SDK wiring and local network configuration; Mesh supplies Cardano wallet and transaction tooling. See [NOTICE](NOTICE) for attribution. The repository is licensed under [Apache 2.0](LICENSE). AI-assisted implementation is disclosed in NOTICE.
 
-No source presentation decks, private credentials, proving-key downloads, or personal wallet keys are included in this repository. The demo uses synthetic profiles and a standard synthesized narration voice; its production notes disclose presentation edits.
+All demonstration profiles are fictional. No source presentation decks, real student records, private credentials, proving-key downloads, or personal wallet keys are included in this repository.
